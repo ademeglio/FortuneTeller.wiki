@@ -19,18 +19,18 @@ If the user enters a number less than zero, give the user a bad location!
 
 ## Mode of Transportation
 Determined by user's favorite color
-    * red: 
-    * orange:
-    * yellow:
-    * green:
-    * blue:
-    * indigo:
-    * violet:
+    * red: Harley Davidson
+    * orange: Donkey
+    * yellow: FFR 818C
+    * green: VW Bug
+    * blue: Fighter Jet
+    * indigo: Rocket Ship
+    * violet: Unicorn
 
 ## Bank Balance
 Determined by user's birth month.
 If the user enters something other than 1-12 for birth month, the user's balance will be $0.00
-   * 1 - 4: 
-   * 5 - 8: 
-   * 9 - 12:
-   * anything else:
+   * 1 - 4: $1,555,000.86
+   * 5 - 8: $2,500
+   * 9 - 12:$3.86
+   * anything else:$0.00
