@@ -19,13 +19,13 @@ If the user enters a number less than zero, give the user a bad location!
 
 ## Mode of Transportation
 Determined by user's favorite color
-    * red: Harley Davidson
-    * orange: Donkey
-    * yellow: FFR 818C
-    * green: VW Bug
-    * blue: Fighter Jet
-    * indigo: Rocket Ship
-    * violet: Unicorn
+*   red: Harley Davidson
+*   orange: Donkey
+*   yellow: FFR 818C
+*   green: VW Bug
+*   blue: Fighter Jet
+*   indigo: Rocket Ship
+*   violet: Unicorn
 
 ## Bank Balance
 Determined by user's birth month.
