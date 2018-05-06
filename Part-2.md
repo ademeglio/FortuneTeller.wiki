@@ -14,7 +14,7 @@ If the user enters a number less than zero, give the user a bad location!
 * 1: Paris, France
 * 2: Anaheim, CA
 * 3: Orlando, FL
-* >3: Estes Park, CO
+* ">3: Estes Park, CO"
 * <0: North Pole
 
 ## Mode of Transportation
