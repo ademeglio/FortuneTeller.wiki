@@ -4,9 +4,9 @@ _Due Wednesday, May 9th, 2018_
 Develop a console application that will tell the user's fortune based on data received from the user.
 ### To do:
 * Ask the user for the user’s first name.  **DONE**
-    > For names, I want to validate input. No ints! > Still a work in progress
+    > For names, I want to validate input. No ints!  _Still a work in progress_
 * Ask the user for the user’s last name. **DONE**
-    > validate input > Still a work in progress
+    > I want to validate input. No ints!  _Still a work in progress_
 * Ask the user for the user’s age. **DONE**
     > Validate that the age should be greater than 0. **DONE**
 * Ask the user for the user’s birth month (as an ‘int’). **DONE**
