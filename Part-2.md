@@ -2,8 +2,8 @@
 
 ## Retirement Years
 The user's number of retirement will be based on whether the user's age is odd or even.
-    * ODD: 7 (lucky)
-    * Even: 13 (Unlucky)
+* ODD: 7 (lucky)
+* Even: 13 (Unlucky)
 
 ## Vacation Home Location
 The location of the user’s vacation home will be based on how many siblings the user has. 
